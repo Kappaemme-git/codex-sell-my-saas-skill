@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sell My SaaS"
+  short_description: "Turn a SaaS URL into platform-native sales posts."
+  default_prompt: "Write X, LinkedIn, and Reddit posts for this SaaS URL with a direct, non-cringe tone:"

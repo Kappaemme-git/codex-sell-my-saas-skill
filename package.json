@@ -1,0 +1,37 @@
+{
+  "name": "codex-sell-my-saas-skill",
+  "version": "1.0.0",
+  "description": "Install the Sell My SaaS Codex skill to turn product URLs into X, LinkedIn, and Reddit sales posts.",
+  "bin": {
+    "codex-sell-my-saas-skill": "bin/install.js"
+  },
+  "files": [
+    "bin",
+    "sell-my-saas",
+    "README.md"
+  ],
+  "keywords": [
+    "codex",
+    "codex-skill",
+    "saas",
+    "sales",
+    "copywriting",
+    "social-media",
+    "x",
+    "linkedin",
+    "reddit"
+  ],
+  "author": "Kappaemme",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kappaemme-git/codex-sell-my-saas-skill.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Kappaemme-git/codex-sell-my-saas-skill/issues"
+  },
+  "homepage": "https://github.com/Kappaemme-git/codex-sell-my-saas-skill#readme",
+  "engines": {
+    "node": ">=18"
+  }
+}
